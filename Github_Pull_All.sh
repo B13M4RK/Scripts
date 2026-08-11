@@ -1,17 +1,18 @@
 #!/bin/bash
 
-cd
-cd Developer/School
+# 1. Schulordner aktualisieren
+cd ~/Developer/School || exit
 git pull
-cd
+notify-send "Git Pull" "Developer/School wurde erfolgreich aktualisiert!"
 
-# Zeigt eine Desktop-Benachrichtigung an
-notify-send "Git Pull" "Documents/School wurde erfolgreich aktualisiert!"
-cd
-
-
-
+# 2. Maglev-Projekt aktualisieren
 cd ~/Developer/Maglev || exit
 git pull origin main
 notify-send "Git Pull" "Maglev wurde erfolgreich aktualisiert!"
+
+# 3. Scripts-Ordner aktualisieren
+cd ~/Scripts || exit
+git pull origin main
+notify-send "Git Pull" "Scripts wurden erfolgreich aktualisiert!"
+
 cd
